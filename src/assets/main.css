@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import './base.css';
+
+html,
+body,
+#app {
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.p-confirm-dialog {
+  border-radius: 18px !important;
+}
+
+.p-confirm-dialog .p-dialog-header {
+  padding: 24px 28px 10px !important;
+}
+
+.p-confirm-dialog .p-dialog-title {
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  color: #334155 !important;
+}
+
+.p-confirm-dialog .p-dialog-content {
+  padding: 20px 28px !important;
+  color: #475569 !important;
+  font-size: 16px !important;
+  text-align: left !important;
+}
+
+.p-confirm-dialog .p-confirm-dialog-message {
+  margin: 0 !important;
+  line-height: 1.6 !important;
+}
+
+.p-confirm-dialog .p-dialog-footer {
+  padding: 10px 28px 24px !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 10px !important;
+}
